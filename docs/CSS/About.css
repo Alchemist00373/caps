@@ -1,0 +1,181 @@
+
+body html {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+      overflow-x: hidden;
+}
+
+/* content css section*/
+.st {
+    display: flex;
+    font-size: 40px;
+    top: 15%;
+    left: 32%;
+    margin-bottom: 50px;
+    margin-top: 70px;
+    padding: auto;
+    flex-direction: column;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+    width: 40%;
+}
+
+.op {
+    display: flex;
+    font-size: 30px;
+    top: 8%;
+    left: 12%;
+    padding: auto;
+    position: relative;
+    margin-bottom: 2%;
+}
+
+.cnt {
+    display: inline-block;
+    text-align: justify;
+    font-size: 27px;
+    flex-direction: wrap;
+    width: 80%;
+    position: relative;
+    left: 10%;
+}
+
+
+
+
+/* Mission and Vision css */
+.mv-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 250px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    color: white;
+}
+
+.mv-card h2 {
+    color: black;
+    background-color: aliceblue;
+    padding: 8px;
+    border-radius: 14px;
+}
+
+.mission-card,
+.vision-card {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 450px;
+    border-radius: 10px;
+    padding: 20px;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    transition: ease-in-out .7s;
+    background: linear-gradient(#001838, #111)padding-box, linear-gradient(45deg,#338bff, #ff9090)border-box;
+    border-radius: 12px;
+    border: 4px solid transparent;
+}
+
+
+.mission-card p,
+.vision-card p {
+    font-size: 25px;
+    text-align: justify;
+}
+
+.mission-card:hover,
+.vision-card:hover {
+    transform: scale(1.04);
+    transition: .4s ease-in-out;
+}
+
+
+
+
+
+
+/* Team info css*/
+.dp {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1%;
+    left: 5%;
+    position: relative;
+    margin-top: 1%;
+    font-size: 25px; 
+    padding: 3px 3px;
+    justify-self: unset;
+    margin-bottom: 0;
+}
+
+.bd{
+    border-top: 3px solid black;
+}
+
+.team-info {
+    display: flex;
+    gap: 2%;
+    justify-content: center;
+    position: relative;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.bgd {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 400px;
+  min-height: 600px; /* scalable height */
+  background: linear-gradient(#001838, #111) padding-box,
+              linear-gradient(45deg,#338bff, #ff9090) border-box;
+  border-radius: 12px;
+  border: 4px solid transparent;
+  padding: 20px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+.pic {
+  width: 200px;
+  height: 220px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 15px; /* spacing between image and text */
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+
+.team-info h3 {
+  color: white;
+  font-size: 20px;
+  margin: 10px 0;
+  text-align: center;
+  background: linear-gradient(#550018, #111) padding-box,
+              linear-gradient(45deg, rgb(158, 24, 0), #ffcc00) border-box;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  padding: 6px 10px;
+  width: fit-content;
+}
+
+.description {
+  color: white;
+  font-size: 16px;
+  margin: 6px 0;
+  text-align: left;
+  width: 100%;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

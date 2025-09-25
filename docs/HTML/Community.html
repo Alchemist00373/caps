@@ -1,0 +1,106 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="../CSS/font.css">
+  <link rel="stylesheet" href="../CSS/Com.css">
+  <title>Community Forum</title>
+</head>
+
+<body>
+<!-- Header Section -->
+  <header class="header-container">
+    <div class="logo-header">
+      <img class="plg" src="../Image source/lg1.jpg" alt="">
+      <h1 class="logo">Expedition of the Thousand's Shores</h1>
+    </div>
+
+    <!-- Menu -->
+    <nav class="Menu-navigator">
+      <ul class="Menu">
+        <li> <a href="Home.html">Home</a></li>
+        <li> <a class="active" href="Community.html">Community</a></li>
+        <li><a href="About.html">About</a></li>
+      </ul>
+    </nav>
+
+    <!-- Auth Buttons -->
+       <div class="auth-buttons">
+      <a href="../HTML/login.html">
+        <button><b>Login | Register</b></button>
+      </a>
+    </div>
+
+  </header>  <!-- End of Header Section -->
+
+
+
+<!-- Post Creation Section -->
+<section class="post-section">
+  <h2>Share something</h2>
+  <form id="postForm" class="post-form">
+    <textarea id="postContent" placeholder="Write your post..." rows="3"></textarea>
+    <button type="submit">Post</button>
+  </form>
+</section>
+
+
+<!-- Posts Display Section -->
+<section class="posts-display">
+  <h2>Community Posts</h2>
+  <ul id="postsList" class="posts-list"></ul>
+</section>
+
+
+
+
+
+<!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-links">
+      <div>
+
+        <button>Download</button>
+
+        <a href="Community.html">
+          <p>Community</p>
+        </a>
+
+        <a href="About.html">
+          <p>About</p>
+        </a>
+      </div>
+
+      <div>
+        <a href="">
+          <p>Terms and Conditions</p>
+        </a>
+
+        <a href="">
+          <p>Privacy and Policy</p>
+        </a>
+
+        <a href="">
+          <p>Features</p>
+        </a>
+      </div>
+    </div>
+    <div class="contact">
+      <p>Contact Us</p>
+      <div class="socials">
+        <img src="insta.png" alt="Instagram" />
+        <img src="email.png" alt="Email" />
+        <img src="phone.png" alt="Phone" />
+      </div>
+      <p>love3@email.com</p>
+      <p>(+63) 912-948-7899</p>
+    </div>
+  </footer> <!-- End of Footer Section -->
+</body>
+
+<script type="module" src="../JavaScript/communityHandler.js"></script>
+<script type="module" src="../JavaScript/auth.js"></script>
+
+</html>

@@ -1,0 +1,138 @@
+/* === Post Form === */
+.post-section {
+  background: #fff;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  max-width: 700px;
+}
+
+.post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.post-form textarea {
+  resize: none;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.post-form button {
+  align-self: flex-end;
+  background: #0066ff;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.post-form button:hover {
+  background: #0050cc;
+}
+
+/* === Posts List === */
+.posts-display {
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+.posts-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.posts-list li {
+  background: #fff;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.posts-list p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.posts-list small {
+  display: block;
+  color: #777;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* === Comments === */
+.commentsList {
+  list-style: none;
+  padding-left: 15px;
+  margin-top: 10px;
+}
+
+.commentsList li {
+  background: #f9f9f9;
+  margin-top: 8px;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.commentsList p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.commentsList small {
+  font-size: 11px;
+  color: #555;
+}
+
+.commentForm {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.commentForm input {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.commentForm button {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.commentForm button:hover {
+  background: #218838;
+}
+
+/* === Delete Buttons === */
+button.delete-btn {
+  margin-top: 10px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+button.delete-btn:hover {
+  background: #c82333;
+}

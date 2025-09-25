@@ -1,0 +1,286 @@
+body html {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  min-width: 100vw;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+/* Body style */
+.statement {
+  margin-top: 70px;
+  display: flex;
+  flex-direction: column;
+  color: black;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+}
+
+p.ptop {
+
+  position: relative;
+  font-size: 23px;
+  top: 15%;
+  text-align: center;
+  width: 300px;
+
+}
+
+.Paragraph {
+  position: relative;
+  width: 550px;
+  height: 50px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  text-align: center;
+  text-transform: capitalize;
+  top: 4%;
+  margin-bottom: 60px;
+  border-bottom: #000000 2px solid;
+  border-top: #000000 2px solid;
+  font-size: 30px;
+  flex: 1;
+  border-color: #000000;
+  width: 700px;
+}
+
+p.pbot {
+
+
+  position: relative;
+  font-size: 23px;
+  width: 300px;
+  bottom: 16%;
+  text-align: center;
+
+}
+
+.play-section {
+  display: block;
+  position: relative;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 50px;
+  width: 100%;
+  margin-bottom: 50px;
+  margin-top: 0px;
+  background-color: rgba(0, 0, 0, 0.638);
+  border-radius: 6px;
+
+}
+
+.play-section h2 {
+  margin: auto;
+}
+
+.play-section p {
+  font-size: 20px;
+}
+
+.wa {
+  display: flex;
+  justify-content: center;
+  transform: translateY(270%);
+  font-size: 20px;
+}
+
+.characters {
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+
+
+}
+
+.characters img {
+  display: flex;
+  height: 64px;
+}
+
+.subtitle {
+  margin-top: auto;
+}
+
+
+
+/* Download button section */
+
+.download {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+
+.apkdl span {
+  display: inline-block;
+  animation: none;
+  font-size: larger;
+  animation: wave 2s ease-in-out infinite;
+}
+
+
+.apkdl {
+  color: #000000;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: larger;
+  color: rgb(255, 255, 255);
+  overflow: hidden;
+  margin: auto;
+  padding: auto;
+  transition: .3s;  
+  background: linear-gradient(#392600, #e2da00)padding-box, linear-gradient(45deg, rgb(238, 255, 0), #000000)border-box;
+  border-radius: 12px;
+  border: 2px solid transparent;
+}
+
+/*
+.apkdl::before {
+  content: "";
+  background: linear-gradient(
+    45deg,
+    #FF0000, #FF7300, #FFFB00, #48FF00,
+    #00FFD5, #002BFF, #FF00C8, #FF0000
+  );
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 600%;
+  z-index: -1;
+  width: calc(100% + 4px);
+  height:  calc(100% + 4px);
+  filter: blur(8px);
+  transition: opacity .3s ease-in-out;
+  animation: glowing 20s linear infinite;
+  border-radius: 10px;
+  opacity: 0;
+}
+
+
+
+/* hover */
+
+.apkdl:hover {
+  margin: auto;
+  padding: auto;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  color: #ffffff;
+  transition: ease-in-out .55s;
+
+}
+
+/*
+.apkdl:hover::before {
+  opacity: 1;
+}
+
+.apkdl:active:after {
+  background: transparent;
+}
+
+.apkdl:active {
+  color: #000;
+  font-weight: bold;
+}
+
+ /*Stagger delays for wave effect */
+.apkdl span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.apkdl span:nth-child(2) {
+  animation-delay: 0.01s;
+}
+
+.apkdl span:nth-child(3) {
+  animation-delay: 0.15s;
+}
+
+.apkdl span:nth-child(4) {
+  animation-delay: 0.2s;
+}
+
+.apkdl span:nth-child(5) {
+  animation-delay: 0.25s;
+}
+
+.apkdl span:nth-child(6) {
+  animation-delay: 0.30s;
+}
+
+.apkdl span:nth-child(7) {
+  animation-delay: 0.35s;
+}
+
+.apkdl span:nth-child(8) {
+  animation-delay: 0.40s;
+}
+
+@keyframes wave {
+  0% {
+    transform: translateY(3);
+  }
+
+  25% {
+    transform: translateY(-9px);
+  }
+
+  50% {
+    transform: translateY(-3);
+  }
+
+  75% {
+    transform: translateY(9px);
+  }
+
+  100% {
+    transform: translateY(3);
+  }
+}
+/*
+@keyframes colorwave {
+  0% {
+    background-color: #053900;
+    color: #fcfcfc;
+    background-position: 0 0;
+  }
+
+  25% {
+    background-color: red;
+    color: white;
+    background-position: 0 0;
+  }
+
+  50% {
+    background-color: #0000ff;
+    color: #ffffff;
+    background-position: 400% 0;
+  }
+
+  75% {
+    background-color: indigo;
+    color: #ffffff;
+    background-position: 0 0;
+  }
+
+  100% {
+    background-color: #053900;
+    color: #ffffff;
+    background-position: 0 0;
+  }
+  
+}
+
+@keyframes glowing {
+  0% {background-position: 0 0;}
+  50% {background-position: 400% 0;}
+  100% {background-position: 0 0;}
+}
+*/
